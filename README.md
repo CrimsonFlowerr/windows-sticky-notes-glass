@@ -2,6 +2,18 @@
 
 Pastel Notes is a native Windows desktop widget with softly translucent notes in 19 reference-inspired pastel colors plus the original Sky option.
 
+## Features
+
+- **Always-on-top notes.** Drag widgets by their banner to place them anywhere on the desktop. Minimize or close a widget and reopen it from the dock.
+- **Five shapes and 20 colors.** Choose Rounded, Heart, Cloud, Flower, or Pebble. The palette includes 19 reference-inspired shades plus Sky, all with a translucent glass finish. The picker previews the shapes and colors before you apply them.
+- **Three templates for every shape.** Write a plain note, make a checklist, or use Daily plan to separate **Today** from **Later**. Change the shape, color, or template anytime. Switching templates preserves what you entered in each one.
+- **Interactive checklists.** Add tasks with **Enter** or **+**, check them off with a glass checkbox, and remove them with **×**. The task field and controls are inset to fit each shape.
+- **Central notes dock.** Startup opens the dock with all saved notes, their shapes and templates, and their open, minimized, or closed status. Untitled notes display their template and a note number.
+- **Bulk actions and a recycle bin.** Select individual notes or all notes to move them to the bin. Restore recently recycled notes, permanently delete selected notes, or empty the bin. The bin retains the 20 most recently recycled notes.
+- **Windows notification area.** The custom tray icon opens the dock and provides shortcuts for creating a note and quitting the app.
+- **Local autosave.** Note content, checklist progress, appearance, widget positions, and recycle-bin contents save on the device.
+- **High-DPI support.** Pixel-aligned text and centered vector icons keep controls readable at Windows display scaling settings.
+
 ## Run the Windows app
 
 Download `PastelNotes.exe` from the repository’s Releases page and double-click it. The app requires 64-bit Windows with .NET Framework 4.8 or later. The EXE contains the app and its icon. There is no setup wizard to run.
