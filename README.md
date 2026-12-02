@@ -18,6 +18,10 @@ Pastel Notes is a native Windows desktop widget with softly translucent notes in
 
 Download `PastelNotes.exe` from the repository’s Releases page and double-click it. The app requires 64-bit Windows with .NET Framework 4.8 or later. The EXE contains the app and its icon. There is no setup wizard to run.
 
+## Development guide
+
+See the [Pastel Notes development guide](DEVELOPMENT.md) for the app's design history, source map, feature walkthroughs, and verification process.
+
 ## Build from source
 
 Run this from the project directory in PowerShell on 64-bit Windows with .NET Framework 4.8 or later.
